@@ -21,6 +21,7 @@ using Silk.NET.Windowing;
 if (OperatingSystem.IsLinux())
 {
     Environment.SetEnvironmentVariable("WAYLAND_DISPLAY", null);
+    //test
 }
 
 string crashLogPath = Path.Combine(AppContext.BaseDirectory, "crash.log");
